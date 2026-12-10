@@ -1,0 +1,4 @@
+STUDENT PROFILE
+Name: Rahul Kumar
+ID: GU-1002
+Dept: AI & DS
