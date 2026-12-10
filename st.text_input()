@@ -1,0 +1,2 @@
+name = st.text_input('Student Full Name:', 'Asha Sharma')
+roll_no = st.text_input('Roll Number / GU ID:', 'GU-2026-0101')
